@@ -1,0 +1,8 @@
+elasticsearch
+requests
+pymupdf
+jieba
+langchain_community
+langchain
+tiktoken
+openai

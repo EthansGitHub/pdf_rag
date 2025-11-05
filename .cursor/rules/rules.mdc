@@ -1,0 +1,36 @@
+---
+alwaysApply: true
+---
+
+# Code Style and Quality
+- Follow PEP8 guidelines strictly
+- No comments in code - code should be self-explanatory
+- Keep code simple and elegant - avoid overengineering
+- Remove redundant, repetitive, or unused code
+- Prefer direct implementations (e.g., use `{...}` instead of `dict(...)`)
+- Code should be clean and minimal without unnecessary complexity
+
+# File Organization
+- All Python code should be in the `src` folder
+- Use modular structure with separate files for different concerns
+- Use environment variables for sensitive configuration (e.g., OpenAI API key, Elastic Search username and password)
+- Use config.py for non-sensitive URLs
+- Do not create README.md, .gitignore, or documentation unless explicitly requested
+
+# Imports
+- Use lazy imports in main.py only (import within choice blocks to speed up startup)
+- All other files should have imports at the top of the file
+- Remove unused imports, except readline
+
+# Code Patterns
+- Use singleton pattern for API clients (Elasticsearch, OpenAI)
+
+# Language and Localization
+- Ensure prompts instruct AI models to respond in the user's language
+- Support both Chinese and English text processing
+
+# Documentation
+- Keep README.md simple and concise
+- Include only essential information: features, setup, usage, and project structure
+- Use clear section headers and simple formatting
+- Avoid unnecessary details or verbose explanations
